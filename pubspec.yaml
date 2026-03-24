@@ -1,0 +1,51 @@
+name: password_manager
+description: "A new Flutter project."
+publish_to: 'none'
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.4
+  share_plus: ^7.2.1
+  font_awesome_flutter: ^10.7.0
+  flutter_vector_icons: ^2.0.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^6.0.0
+
+
+flutter:
+  assets:
+    - assets/images/pic.png
+    - assets/images/pro.png
+    - assets/images/save.png
+    - assets/images/pencil.png
+    - assets/images/card.png
+    - assets/images/update.png
+    - assets/images/copy.png
+    - assets/images/note.png
+    - assets/images/fvrt.png
+    - assets/images/setting.png
+    - assets/images/safety.png
+    - assets/images/add_item.png
+    - assets/images/
+
+
+  uses-material-design: true
+
+
+
