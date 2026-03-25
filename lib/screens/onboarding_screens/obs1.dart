@@ -1,0 +1,71 @@
+import 'package:flutter/material.dart';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_navigation/src/extension_navigation.dart';
+import 'package:password_manager/screens/onboarding_screens/obs2.dart';
+import '../../constants/AppColors.dart';
+import 'obs4.dart';
+import 'widgets/onboarding_image.dart';
+import 'widgets/onboarding_title.dart';
+import 'widgets/onboarding_subtitle.dart';
+import 'widgets/onboarding_indicator.dart';
+import 'widgets/continue_button.dart';
+
+class Obs1Screen extends StatelessWidget {
+  const Obs1Screen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: AppColors.background,
+      body: SafeArea(
+        child: Center(
+          child: Container(
+            padding: const EdgeInsets.symmetric(
+              horizontal: 24,
+              vertical: 30,
+            ),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+
+                const SizedBox(),
+
+                const OnboardingImage(
+                  imagePath: "assets/images/obs1.png",
+                ),
+
+                Column(
+                  children: [
+
+                    const OnboardingTitle(
+                      text: "Keep All Passwords Secure",
+                      fontSize: 20,
+                    ),
+
+                    const SizedBox(height: 8),
+
+                    const OnboardingSubtitle(
+                      text: "All your logins in one safe vault",
+                    ),
+
+                    const SizedBox(height: 20),
+
+                    const OnboardingIndicator(
+                      activeIndex: 0,
+                    ),
+
+                    const SizedBox(height: 30),
+
+                    ContinueButton(
+                      onTap: () { Get.to(Obs2Screen());},
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
